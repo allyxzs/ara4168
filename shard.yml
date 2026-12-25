@@ -1,0 +1,10 @@
+name: ara4168
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Pet Environmental Enrichment Chronicler — Chronicler for pet environmental enrichment with a timeline, described photos, milestones and a look back (ARA 4168, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara4168:
+    main: src/main.cr
